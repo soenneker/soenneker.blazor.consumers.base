@@ -45,9 +45,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Blazor.Consumers.Core" Version="11.0.874" />
+        <PackageReference Include="Soenneker.Blazor.Consumers.Core" Version="11.0.875" />
         <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.272" />
         <PackageReference Include="Soenneker.Dtos.Results.Paged" Version="11.0.80" />
-        <PackageReference Include="Soenneker.Extensions.HttpResponseMessage" Version="11.0.2728" />
+        <PackageReference Include="Soenneker.Extensions.HttpResponseMessage" Version="11.0.2729" />
     </ItemGroup>
 </Project>
